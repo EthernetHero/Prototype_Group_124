@@ -36,7 +36,7 @@ function renderItem(item) {
         : '';
     
     const addHwBtn = isCurrent 
-        ? `<button class="add-hw-btn" type="button" aria-label="Добавить ДЗ на следующую неделю">+</button>`
+        ? `<button class="add-hw-btn" type="button" aria-label="Добавить ДЗ на следующее занятие">+</button>`
         : '';
 
     return `
@@ -139,7 +139,7 @@ wrapper.addEventListener('click', (e) => {
     const addBtn = e.target.closest('.add-hw-btn');
     if (addBtn) {
         e.stopPropagation();
-        const result = window.prompt('Домашнее задание на следующую неделю:', '');
+        const result = window.prompt('Домашнее задание на следующее занятие:', '');
         if (result !== null && result.trim() !== '') {
             window.alert('Сохранено: ' + result);
         }
