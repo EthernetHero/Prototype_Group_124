@@ -95,7 +95,8 @@ const scheduleData = [
                 endTime: "14:45",
                 subject: "(лек./пр.) Основы проектной деятельности",
                 room: "-",
-                hw: ""
+                hw: "",
+                isCurrent:  true
             }
         ]
     },
