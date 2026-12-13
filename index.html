@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prototype 124</title>
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+
+<header class="top-bar">
+    <div class="top-bar__left">
+        <h1 class="top-bar__title">Дневник</h1>
+    </div>
+    <div class="top-bar__actions">
+        <button class="btn btn--add-hw" type="button">+ ДЗ</button>
+
+        <div class="dropdown">
+            <button class="btn btn--add-note" type="button">+ Заметка ▾</button>
+            <div class="dropdown__menu">
+                <button class="dropdown__item" type="button">Личная</button>
+                <button class="dropdown__item" type="button">Общая</button>
+            </div>
+        </div>
+
+        <button class="btn btn--icon theme-toggle" type="button" aria-label="Сменить тему">☾</button>
+        <button class="btn btn--icon profile-toggle" type="button" aria-label="Профиль">П</button>
+    </div>
+</header>
+
+<div class="view-switcher">
+    <button class="view-switcher__btn is-active" type="button">Неделя</button>
+    <span class="view-switcher__divider">|</span>
+    <button class="view-switcher__btn" type="button">Сегодня</button>
+    <span class="view-switcher__divider">|</span>
+    <button class="view-switcher__btn" type="button">Завтра</button>
+</div>
+
+<main id="schedule-wrapper" class="schedule-wrapper"></main>
+
+<script src="src/js/data.js"></script>
+<script src="src/js/main.js"></script>
+</body>
+</html>
