@@ -208,7 +208,6 @@ background: rgba(0, 47, 167, 0.04);
 .day-note {
 display: none;
 background: rgba(0, 47, 167, 0.04);
-border-left: 3px solid var(--color-primary);
 color: var(--color-text);
 font-size: 14px;
 line-height: 1.5;
