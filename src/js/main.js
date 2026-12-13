@@ -70,7 +70,7 @@ function renderSchedule(data) {
     `);
 
     data.forEach((day, dayIndex) => {
-        const isToday = dayIndex === 0;
+        const isToday = Boolean(day.isToday);
         const hasNote = Boolean(day.dayNote);
         const todayClass = isToday ? 'is-today' : '';
         const noteClass = hasNote ? 'has-note' : '';
